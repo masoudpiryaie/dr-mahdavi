@@ -1,0 +1,640 @@
+{
+  "services": [
+    {
+      "key": "rhinoplasty",
+      "lang": "en",
+      "title": "Rhinoplasty Consultation",
+      "excerpt": "Individual assessment of nasal form, function, goals, options and limitations before any treatment decision.",
+      "content": "<h2>About the consultation</h2><p>Rhinoplasty changes the shape of the nose. A careful consultation should also consider nasal breathing, previous injury or surgery, general health, expectations and the limits of what treatment can achieve.</p><h2>Planning</h2><p>The appropriate plan is individual. Examination and discussion are needed before a clinician can say whether surgery is suitable, what alternatives exist, and which risks are relevant.</p><p>This page is general information and does not replace personal medical advice.</p>",
+      "category": "Nasal care",
+      "image": "ent"
+    },
+    {
+      "key": "septoplasty",
+      "lang": "en",
+      "title": "Septoplasty & Nasal Breathing",
+      "excerpt": "Assessment of a deviated nasal septum and other possible causes of nasal blockage.",
+      "content": "<h2>About septoplasty</h2><p>The nasal septum separates the two sides of the nose. When a deviation contributes to persistent nasal obstruction, an ENT assessment can help identify the cause and discuss suitable options.</p><h2>Individual assessment</h2><p>Nasal blockage can have more than one cause, so treatment should be based on examination and symptoms rather than on a website description alone.</p><p>This page is general information and does not replace personal medical advice.</p>",
+      "category": "Nasal care",
+      "image": "ent"
+    },
+    {
+      "key": "sinus-nasal-care",
+      "lang": "en",
+      "title": "Sinus & Nasal Care",
+      "excerpt": "Evaluation of persistent or recurring nasal and sinus symptoms with an individual treatment plan.",
+      "content": "<h2>Sinus and nasal symptoms</h2><p>Blocked nose, discharge, facial pressure and changes in smell can have different causes. An ENT consultation focuses on the history, examination and whether further assessment is appropriate.</p><p>Treatment depends on the underlying cause and may be medical, procedural, or a combination. No single option is right for everyone.</p>",
+      "category": "Rhinology",
+      "image": "ent"
+    },
+    {
+      "key": "general-ent",
+      "lang": "en",
+      "title": "General ENT Consultation",
+      "excerpt": "Assessment for common ear, nose and throat concerns with clear next steps and follow-up planning.",
+      "content": "<h2>ENT consultation</h2><p>A consultation starts with your symptoms and relevant history, followed by an appropriate examination. If testing or another specialist is needed, the next steps can be discussed after assessment.</p><p>Online information cannot provide a diagnosis. Seek urgent medical care for severe or rapidly worsening symptoms.</p>",
+      "category": "ENT",
+      "image": "room"
+    },
+    {
+      "key": "facial-aesthetic-consultation",
+      "lang": "en",
+      "title": "Facial Aesthetic Consultation",
+      "excerpt": "A consultation focused on goals, realistic expectations, alternatives, limitations and informed decision-making.",
+      "content": "<h2>Consultation first</h2><p>Aesthetic treatment should begin with a personal assessment and a clear discussion of goals, alternatives, expected limits and relevant risks. No result can be guaranteed.</p><p>The clinician should confirm whether a requested treatment is appropriate for the individual before any procedure is planned.</p>",
+      "category": "Facial aesthetics",
+      "image": "room"
+    },
+    {
+      "key": "rhinoplasty",
+      "lang": "fa",
+      "title": "مشاوره رینوپلاستی",
+      "excerpt": "ارزیابی فردی فرم و عملکرد بینی، اهداف، گزینه‌ها و محدودیت‌ها پیش از هر تصمیم درمانی.",
+      "content": "<h2>درباره مشاوره</h2><p>رینوپلاستی شکل بینی را تغییر می‌دهد. در یک مشاوره دقیق، تنفس بینی، سابقه آسیب یا جراحی، وضعیت عمومی سلامت، انتظارها و محدودیت‌های درمان نیز باید بررسی شوند.</p><h2>برنامه‌ریزی</h2><p>برنامه مناسب برای هر فرد متفاوت است. پیش از تصمیم درباره جراحی، معاینه و گفت‌وگو درباره گزینه‌ها، جایگزین‌ها و خطرهای مرتبط لازم است.</p><p>این متن اطلاعات عمومی است و جایگزین توصیه پزشکی فردی نیست.</p>",
+      "category": "مراقبت بینی",
+      "image": "ent"
+    },
+    {
+      "key": "septoplasty",
+      "lang": "fa",
+      "title": "سپتوپلاستی و تنفس بینی",
+      "excerpt": "ارزیابی انحراف تیغه بینی و سایر علت‌های احتمالی گرفتگی بینی.",
+      "content": "<h2>درباره سپتوپلاستی</h2><p>تیغه بینی دو سمت بینی را از هم جدا می‌کند. اگر انحراف تیغه در گرفتگی مداوم بینی نقش داشته باشد، ارزیابی متخصص ENT می‌تواند به مشخص شدن علت و بررسی گزینه‌های مناسب کمک کند.</p><h2>ارزیابی فردی</h2><p>گرفتگی بینی می‌تواند بیش از یک علت داشته باشد، بنابراین انتخاب درمان باید بر پایه علائم و معاینه انجام شود.</p><p>این متن اطلاعات عمومی است و جایگزین توصیه پزشکی فردی نیست.</p>",
+      "category": "مراقبت بینی",
+      "image": "ent"
+    },
+    {
+      "key": "sinus-nasal-care",
+      "lang": "fa",
+      "title": "مراقبت سینوس و بینی",
+      "excerpt": "بررسی علائم مداوم یا تکرارشونده بینی و سینوس و برنامه‌ریزی درمان بر اساس ارزیابی فردی.",
+      "content": "<h2>علائم سینوس و بینی</h2><p>گرفتگی بینی، ترشحات، فشار صورت و تغییر بویایی می‌توانند علت‌های مختلفی داشته باشند. مشاوره ENT بر شرح حال، معاینه و نیاز احتمالی به بررسی بیشتر تمرکز دارد.</p><p>درمان به علت اصلی بستگی دارد و یک روش برای همه مناسب نیست.</p>",
+      "category": "رینولوژی",
+      "image": "ent"
+    },
+    {
+      "key": "general-ent",
+      "lang": "fa",
+      "title": "مشاوره عمومی گوش، حلق و بینی",
+      "excerpt": "ارزیابی مشکلات رایج گوش، بینی و گلو همراه با توضیح مرحله بعد و برنامه پیگیری.",
+      "content": "<h2>مشاوره ENT</h2><p>مشاوره با بررسی علائم و سابقه مرتبط شروع می‌شود و سپس معاینه مناسب انجام می‌گیرد. در صورت نیاز به آزمایش یا ارجاع، مراحل بعد از ارزیابی توضیح داده می‌شود.</p><p>اطلاعات آنلاین نمی‌تواند تشخیص پزشکی ارائه دهد.</p>",
+      "category": "ENT",
+      "image": "room"
+    },
+    {
+      "key": "facial-aesthetic-consultation",
+      "lang": "fa",
+      "title": "مشاوره زیبایی صورت",
+      "excerpt": "مشاوره با تمرکز بر اهداف، انتظارهای واقع‌بینانه، گزینه‌های جایگزین، محدودیت‌ها و تصمیم آگاهانه.",
+      "content": "<h2>اول مشاوره</h2><p>هر درمان زیبایی باید با ارزیابی فردی و گفت‌وگوی روشن درباره هدف‌ها، گزینه‌ها، محدودیت‌های نتیجه و خطرهای مرتبط آغاز شود. هیچ نتیجه‌ای قابل تضمین نیست.</p><p>پیش از برنامه‌ریزی هر اقدام، پزشک باید مناسب بودن درمان را برای فرد بررسی کند.</p>",
+      "category": "زیبایی صورت",
+      "image": "room"
+    },
+    {
+      "key": "rhinoplasty",
+      "lang": "ar",
+      "title": "استشارة تجميل الأنف",
+      "excerpt": "تقييم فردي لشكل الأنف ووظيفته والأهداف والخيارات والحدود قبل اتخاذ قرار علاجي.",
+      "content": "<h2>حول الاستشارة</h2><p>تغيّر جراحة تجميل الأنف شكل الأنف. يجب أن تشمل الاستشارة الدقيقة أيضاً التنفس الأنفي والتاريخ الصحي والتوقعات وحدود ما يمكن للعلاج تحقيقه.</p><h2>التخطيط</h2><p>الخطة المناسبة تختلف من شخص لآخر، ولذلك يلزم الفحص والنقاش قبل اتخاذ أي قرار علاجي.</p><p>هذه معلومات عامة ولا تحل محل النصيحة الطبية الفردية.</p>",
+      "category": "العناية بالأنف",
+      "image": "ent"
+    },
+    {
+      "key": "septoplasty",
+      "lang": "ar",
+      "title": "تقويم الحاجز الأنفي والتنفس",
+      "excerpt": "تقييم انحراف الحاجز الأنفي والأسباب الأخرى المحتملة لانسداد الأنف.",
+      "content": "<h2>حول تقويم الحاجز</h2><p>يفصل الحاجز الأنفي بين جانبي الأنف. عندما يساهم انحرافه في انسداد مستمر، يساعد تقييم اختصاصي الأنف والأذن والحنجرة على تحديد السبب ومناقشة الخيارات المناسبة.</p><p>قد يكون لانسداد الأنف أكثر من سبب، لذلك يعتمد العلاج على الأعراض والفحص الفردي.</p>",
+      "category": "العناية بالأنف",
+      "image": "ent"
+    },
+    {
+      "key": "sinus-nasal-care",
+      "lang": "ar",
+      "title": "رعاية الجيوب الأنفية والأنف",
+      "excerpt": "تقييم الأعراض المستمرة أو المتكررة في الأنف والجيوب ووضع خطة مناسبة بعد الفحص.",
+      "content": "<h2>أعراض الأنف والجيوب</h2><p>قد يكون لانسداد الأنف والإفرازات وضغط الوجه وتغير حاسة الشم أسباب مختلفة. تركز استشارة ENT على التاريخ المرضي والفحص والحاجة إلى تقييم إضافي.</p><p>يعتمد العلاج على السبب، ولا توجد طريقة واحدة تناسب الجميع.</p>",
+      "category": "الأنف والجيوب",
+      "image": "ent"
+    },
+    {
+      "key": "general-ent",
+      "lang": "ar",
+      "title": "استشارة عامة للأنف والأذن والحنجرة",
+      "excerpt": "تقييم مشكلات الأذن والأنف والحنجرة الشائعة مع توضيح الخطوات التالية والمتابعة.",
+      "content": "<h2>استشارة ENT</h2><p>تبدأ الاستشارة بمراجعة الأعراض والتاريخ ذي الصلة ثم الفحص المناسب. بعد التقييم يمكن مناقشة الحاجة إلى فحوصات أو إحالة إضافية.</p><p>المعلومات على الإنترنت لا تقدم تشخيصاً شخصياً.</p>",
+      "category": "ENT",
+      "image": "room"
+    },
+    {
+      "key": "facial-aesthetic-consultation",
+      "lang": "ar",
+      "title": "استشارة تجميل الوجه",
+      "excerpt": "استشارة تركز على الأهداف والتوقعات الواقعية والبدائل والحدود واتخاذ قرار واعٍ.",
+      "content": "<h2>الاستشارة أولاً</h2><p>يجب أن يبدأ أي علاج تجميلي بتقييم شخصي ونقاش واضح حول الأهداف والبدائل وحدود النتيجة والمخاطر ذات الصلة. لا يمكن ضمان نتيجة معينة.</p><p>يجب أن يؤكد الطبيب ملاءمة العلاج للشخص قبل التخطيط لأي إجراء.</p>",
+      "category": "تجميل الوجه",
+      "image": "room"
+    }
+  ],
+  "faqs": [
+    {
+      "key": "first-consultation",
+      "lang": "en",
+      "title": "What happens at a first consultation?",
+      "content": "<p>The visit usually starts with your main concern and relevant history, followed by an appropriate examination. Options, limitations and next steps can then be discussed based on your individual findings.</p>"
+    },
+    {
+      "key": "guarantee",
+      "lang": "en",
+      "title": "Can a treatment result be guaranteed?",
+      "content": "<p>No. Medical and aesthetic outcomes vary between people. A responsible consultation should explain realistic goals, limitations and relevant risks before consent.</p>"
+    },
+    {
+      "key": "documents",
+      "lang": "en",
+      "title": "Should I send medical documents through the website form?",
+      "content": "<p>No. The public contact and consultation forms are intended for basic contact details. If documents are needed, the practice should provide an appropriate secure route.</p>"
+    },
+    {
+      "key": "languages",
+      "lang": "en",
+      "title": "Which languages can I use on the website?",
+      "content": "<p>The website supports English, Persian and Arabic. Confirm the language available for the actual medical consultation directly with the practice.</p>"
+    },
+    {
+      "key": "first-consultation",
+      "lang": "fa",
+      "title": "در اولین جلسه مشاوره چه اتفاقی می‌افتد؟",
+      "content": "<p>جلسه معمولاً با بررسی مشکل اصلی و سابقه مرتبط شروع می‌شود و سپس معاینه مناسب انجام می‌گیرد. بعد از آن گزینه‌ها، محدودیت‌ها و مراحل بعد بر اساس شرایط فردی توضیح داده می‌شوند.</p>"
+    },
+    {
+      "key": "guarantee",
+      "lang": "fa",
+      "title": "آیا نتیجه درمان قابل تضمین است؟",
+      "content": "<p>خیر. نتیجه درمان‌های پزشکی و زیبایی بین افراد متفاوت است. در مشاوره باید درباره هدف‌های واقع‌بینانه، محدودیت‌ها و خطرهای مرتبط پیش از رضایت توضیح داده شود.</p>"
+    },
+    {
+      "key": "documents",
+      "lang": "fa",
+      "title": "آیا مدارک پزشکی را از فرم سایت ارسال کنم؟",
+      "content": "<p>خیر. فرم‌های عمومی سایت برای اطلاعات تماس پایه هستند. اگر مدرک پزشکی لازم باشد، مطب باید مسیر امن و مناسب برای ارسال آن معرفی کند.</p>"
+    },
+    {
+      "key": "languages",
+      "lang": "fa",
+      "title": "سایت از چه زبان‌هایی پشتیبانی می‌کند؟",
+      "content": "<p>سایت به انگلیسی، فارسی و عربی در دسترس است. زبان قابل استفاده در مشاوره پزشکی واقعی را مستقیماً با مطب هماهنگ کنید.</p>"
+    },
+    {
+      "key": "first-consultation",
+      "lang": "ar",
+      "title": "ماذا يحدث في الاستشارة الأولى؟",
+      "content": "<p>تبدأ الزيارة عادة بمراجعة المشكلة الرئيسية والتاريخ ذي الصلة ثم الفحص المناسب. بعد ذلك يمكن مناقشة الخيارات والحدود والخطوات التالية وفقاً للحالة الفردية.</p>"
+    },
+    {
+      "key": "guarantee",
+      "lang": "ar",
+      "title": "هل يمكن ضمان نتيجة العلاج؟",
+      "content": "<p>لا. تختلف النتائج الطبية والتجميلية من شخص إلى آخر. يجب شرح الأهداف الواقعية والحدود والمخاطر ذات الصلة قبل الموافقة.</p>"
+    },
+    {
+      "key": "documents",
+      "lang": "ar",
+      "title": "هل أرسل المستندات الطبية عبر نموذج الموقع؟",
+      "content": "<p>لا. النماذج العامة مخصصة لبيانات التواصل الأساسية. إذا كانت المستندات مطلوبة، ينبغي أن توفر العيادة وسيلة آمنة ومناسبة لإرسالها.</p>"
+    },
+    {
+      "key": "languages",
+      "lang": "ar",
+      "title": "ما اللغات المتاحة في الموقع؟",
+      "content": "<p>الموقع متاح بالإنجليزية والفارسية والعربية. يرجى تأكيد لغة الاستشارة الطبية الفعلية مباشرة مع العيادة.</p>"
+    }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "lang": "en",
+      "title": "ENT care built around clear assessment",
+      "excerpt": "Explore ENT and facial care with clear information, individual assessment and realistic expectations.",
+      "content": "<h2>Care starts with understanding the problem</h2><p>Good treatment planning begins with careful assessment. The purpose of this website is to explain the practice areas clearly and help you prepare for a consultation.</p><p>Information here is general. Diagnosis and treatment decisions require an individual clinical assessment.</p>",
+      "image": "room",
+      "status": "publish"
+    },
+    {
+      "key": "contact",
+      "lang": "en",
+      "title": "Contact the practice",
+      "excerpt": "Use the practice details on this page or send a short message.",
+      "content": "<p>Please use the public form only for basic contact information. Do not include sensitive medical documents or detailed medical history.</p>",
+      "image": "room",
+      "status": "publish"
+    },
+    {
+      "key": "medical-disclaimer",
+      "lang": "en",
+      "title": "Medical disclaimer",
+      "excerpt": "Important information about the medical content on this website.",
+      "content": "<p>The information on this website is for general education and practice information. It does not provide a diagnosis and does not replace an examination, personal medical advice or emergency care.</p><p>Individual risks, suitability, recovery and expected outcomes can only be discussed after an appropriate clinical assessment.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "privacy",
+      "lang": "en",
+      "title": "Privacy policy — demo placeholder",
+      "excerpt": "Demo legal copy for presentation only. Replace with a reviewed production privacy policy before public launch.",
+      "content": "<p><strong>Demo placeholder — not the production privacy policy.</strong></p><p>The final page must include the verified controller identity and contact details, processing purposes and legal bases, relevant recipients, retention information and applicable data-protection rights based on the services actually used by the practice.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "cookie-policy",
+      "lang": "en",
+      "title": "Cookie policy — demo placeholder",
+      "excerpt": "Demo legal copy for presentation only. Replace it after the production cookies, analytics and consent tools are known.",
+      "content": "<p><strong>Demo placeholder — not the production cookie policy.</strong></p><p>The final page must match the cookies, analytics, consent configuration and third-party services actually used on the public website.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "legal",
+      "lang": "en",
+      "title": "Legal notice — demo placeholder",
+      "excerpt": "Demo legal copy for presentation only. Add verified practice owner, professional and contact information before launch.",
+      "content": "<p><strong>Demo placeholder — not a production legal notice.</strong></p><p>The final legal notice must use verified practice identity, professional registration and required contact details. These details are intentionally not invented here.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "home",
+      "lang": "fa",
+      "title": "مراقبت ENT بر پایه ارزیابی روشن",
+      "excerpt": "اطلاعات روشن، ارزیابی فردی و انتظارهای واقع‌بینانه برای مراقبت گوش، حلق، بینی و صورت.",
+      "content": "<h2>مراقبت با شناخت دقیق مسئله شروع می‌شود</h2><p>برنامه‌ریزی مناسب درمان با ارزیابی دقیق آغاز می‌شود. هدف این سایت معرفی روشن حوزه‌های کاری مطب و کمک به آمادگی برای مشاوره است.</p><p>اطلاعات سایت عمومی است و تشخیص و تصمیم درمانی به ارزیابی فردی نیاز دارد.</p>",
+      "image": "room",
+      "status": "publish"
+    },
+    {
+      "key": "contact",
+      "lang": "fa",
+      "title": "تماس با مطب",
+      "excerpt": "از اطلاعات تماس این صفحه استفاده کنید یا یک پیام کوتاه بفرستید.",
+      "content": "<p>فرم عمومی فقط برای اطلاعات تماس پایه است. مدارک پزشکی یا شرح حال حساس را از این فرم ارسال نکنید.</p>",
+      "image": "room",
+      "status": "publish"
+    },
+    {
+      "key": "medical-disclaimer",
+      "lang": "fa",
+      "title": "سلب مسئولیت پزشکی",
+      "excerpt": "اطلاعات مهم درباره محتوای پزشکی این وب‌سایت.",
+      "content": "<p>اطلاعات این سایت برای آموزش عمومی و معرفی مطب است. این محتوا تشخیص پزشکی ارائه نمی‌دهد و جایگزین معاینه، توصیه پزشکی فردی یا مراقبت اورژانسی نیست.</p><p>خطرها، مناسب بودن درمان، دوره بهبود و نتیجه مورد انتظار فقط پس از ارزیابی بالینی مناسب قابل بررسی هستند.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "privacy",
+      "lang": "fa",
+      "title": "سیاست حریم خصوصی — نمونه نمایشی",
+      "excerpt": "متن حقوقی نمایشی برای ارائه پروژه. پیش از انتشار عمومی با سیاست حریم خصوصی نهایی و بازبینی‌شده جایگزین شود.",
+      "content": "<p><strong>نمونه نمایشی — این متن سیاست حریم خصوصی نهایی نیست.</strong></p><p>نسخه نهایی باید اطلاعات هویتی و تماس مسئول پردازش، اهداف و مبانی پردازش، دریافت‌کنندگان مرتبط، مدت نگهداری و حقوق قابل اعمال کاربران را بر اساس سرویس‌های واقعی سایت مشخص کند.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "cookie-policy",
+      "lang": "fa",
+      "title": "سیاست کوکی — نمونه نمایشی",
+      "excerpt": "متن نمایشی برای ارائه پروژه. پس از مشخص شدن کوکی‌ها، آنالیتیکس و ابزار رضایت واقعی جایگزین شود.",
+      "content": "<p><strong>نمونه نمایشی — این متن سیاست کوکی نهایی نیست.</strong></p><p>نسخه نهایی باید دقیقاً با کوکی‌ها، ابزارهای آنالیتیکس، تنظیمات رضایت و سرویس‌های شخص ثالثی که در سایت عمومی استفاده می‌شوند هماهنگ باشد.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "legal",
+      "lang": "fa",
+      "title": "اطلاعات حقوقی — نمونه نمایشی",
+      "excerpt": "متن نمایشی برای ارائه پروژه. اطلاعات واقعی مالک مطب، ثبت حرفه‌ای و تماس باید قبل از انتشار اضافه شود.",
+      "content": "<p><strong>نمونه نمایشی — این متن اطلاعیه حقوقی نهایی نیست.</strong></p><p>نسخه نهایی باید شامل هویت تأییدشده مطب، اطلاعات ثبت حرفه‌ای و اطلاعات تماس موردنیاز باشد. این اطلاعات عمداً در این نسخه ساخته نشده‌اند.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "home",
+      "lang": "ar",
+      "title": "رعاية ENT مبنية على تقييم واضح",
+      "excerpt": "معلومات واضحة وتقييم فردي وتوقعات واقعية لرعاية الأنف والأذن والحنجرة والوجه.",
+      "content": "<h2>تبدأ الرعاية بفهم المشكلة</h2><p>يبدأ التخطيط الجيد للعلاج بتقييم دقيق. يهدف هذا الموقع إلى شرح مجالات عمل العيادة بوضوح والمساعدة في الاستعداد للاستشارة.</p><p>المعلومات هنا عامة، أما التشخيص وقرار العلاج فيحتاجان إلى تقييم فردي.</p>",
+      "image": "room",
+      "status": "publish"
+    },
+    {
+      "key": "contact",
+      "lang": "ar",
+      "title": "تواصل مع العيادة",
+      "excerpt": "استخدم بيانات التواصل في هذه الصفحة أو أرسل رسالة قصيرة.",
+      "content": "<p>استخدم النموذج العام لبيانات التواصل الأساسية فقط، ولا ترسل مستندات طبية أو تاريخاً طبياً حساساً من خلاله.</p>",
+      "image": "room",
+      "status": "publish"
+    },
+    {
+      "key": "medical-disclaimer",
+      "lang": "ar",
+      "title": "إخلاء المسؤولية الطبية",
+      "excerpt": "معلومات مهمة حول المحتوى الطبي في هذا الموقع.",
+      "content": "<p>معلومات هذا الموقع للتثقيف العام والتعريف بالعيادة. لا تقدم تشخيصاً ولا تحل محل الفحص أو النصيحة الطبية الفردية أو الرعاية الطارئة.</p><p>لا يمكن مناقشة المخاطر والملاءمة والتعافي والنتائج المتوقعة إلا بعد تقييم سريري مناسب.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "privacy",
+      "lang": "ar",
+      "title": "سياسة الخصوصية — نموذج تجريبي",
+      "excerpt": "نص قانوني تجريبي لعرض المشروع فقط. يجب استبداله بسياسة خصوصية نهائية ومراجعة قبل النشر العام.",
+      "content": "<p><strong>نموذج تجريبي — ليست هذه سياسة الخصوصية النهائية.</strong></p><p>يجب أن تتضمن النسخة النهائية هوية جهة التحكم وبيانات الاتصال وأغراض المعالجة وأسسها والمستلمين ذوي الصلة وفترات الاحتفاظ والحقوق المطبقة وفقاً للخدمات المستخدمة فعلياً.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "cookie-policy",
+      "lang": "ar",
+      "title": "سياسة ملفات الارتباط — نموذج تجريبي",
+      "excerpt": "نص تجريبي لعرض المشروع. يجب استبداله بعد تحديد ملفات الارتباط والتحليلات وأدوات الموافقة الفعلية.",
+      "content": "<p><strong>نموذج تجريبي — ليست هذه سياسة ملفات الارتباط النهائية.</strong></p><p>يجب أن تطابق النسخة النهائية ملفات الارتباط والتحليلات وإعدادات الموافقة وخدمات الجهات الخارجية المستخدمة فعلياً في الموقع العام.</p>",
+      "status": "publish"
+    },
+    {
+      "key": "legal",
+      "lang": "ar",
+      "title": "الإشعار القانوني — نموذج تجريبي",
+      "excerpt": "نص تجريبي لعرض المشروع. أضف بيانات المالك والتسجيل المهني والاتصال الموثقة قبل النشر.",
+      "content": "<p><strong>نموذج تجريبي — ليس هذا إشعاراً قانونياً نهائياً.</strong></p><p>يجب أن تتضمن النسخة النهائية هوية العيادة الموثقة وبيانات التسجيل المهني ومعلومات الاتصال المطلوبة. لم يتم اختلاق هذه البيانات هنا.</p>",
+      "status": "publish"
+    }
+  ],
+  "posts": [
+    {
+      "key": "rhinoplasty-consultation-guide",
+      "lang": "en",
+      "title": "Preparing for a rhinoplasty consultation",
+      "excerpt": "Useful topics to discuss so your consultation focuses on goals, nasal function, options and realistic expectations.",
+      "content": "<p>A useful consultation is a two-way discussion. Explain what concerns you, whether breathing is part of the problem, and any previous nasal injury or surgery. The clinician can then examine the nose and discuss what may or may not be appropriate.</p><p>Ask about alternatives, relevant risks, the expected recovery process and follow-up. Treatment results vary, so the discussion should focus on realistic goals rather than guarantees.</p>",
+      "reference": "NHS: https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/nose-reshaping-rhinoplasty/",
+      "image": "ent"
+    },
+    {
+      "key": "deviated-septum-assessment",
+      "lang": "en",
+      "title": "A deviated septum and nasal blockage",
+      "excerpt": "Why nasal blockage needs an individual assessment before deciding whether septoplasty is relevant.",
+      "content": "<p>The nasal septum divides the two sides of the nose. A deviation can contribute to blockage, but swelling and other nasal conditions can also affect airflow. This is why symptoms and examination matter before choosing treatment.</p><p>When a structural septal problem is important, an ENT clinician can discuss whether septoplasty is an appropriate option and explain the relevant risks and alternatives.</p>",
+      "reference": "University Hospitals Sussex NHS Foundation Trust: https://www.uhsussex.nhs.uk/resources/septoplasty-and-septorhinoplasty/",
+      "image": "ent"
+    },
+    {
+      "key": "sinus-symptoms-assessment",
+      "lang": "en",
+      "title": "When sinus symptoms keep returning",
+      "excerpt": "Persistent or recurring sinus symptoms can have different causes, so assessment should focus on the pattern and underlying problem.",
+      "content": "<p>Sinus symptoms may include nasal blockage or discharge and pressure around the face. Different conditions can produce similar symptoms, and not every episode has the same cause.</p><p>If symptoms are persistent, repeatedly return, or are worrying, a clinical assessment can help determine whether further evaluation is needed.</p>",
+      "reference": "CDC: https://www.cdc.gov/sinus-infection/about/index.html",
+      "image": "room"
+    },
+    {
+      "key": "rhinoplasty-consultation-guide",
+      "lang": "fa",
+      "title": "آمادگی برای مشاوره رینوپلاستی",
+      "excerpt": "موضوعاتی که کمک می‌کنند مشاوره روی هدف‌ها، عملکرد بینی، گزینه‌ها و انتظارهای واقع‌بینانه متمرکز باشد.",
+      "content": "<p>مشاوره مناسب یک گفت‌وگوی دوطرفه است. توضیح دهید چه چیزی برای شما مهم است، آیا مشکل تنفسی وجود دارد و آیا سابقه آسیب یا جراحی بینی داشته‌اید. سپس پزشک می‌تواند پس از ارزیابی درباره گزینه‌های مناسب صحبت کند.</p><p>درباره گزینه‌های جایگزین، خطرهای مرتبط، روند کلی بهبود و پیگیری سؤال کنید. نتیجه درمان بین افراد متفاوت است و نباید تضمین شود.</p>",
+      "reference": "NHS: https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/nose-reshaping-rhinoplasty/",
+      "image": "ent"
+    },
+    {
+      "key": "deviated-septum-assessment",
+      "lang": "fa",
+      "title": "انحراف تیغه بینی و گرفتگی بینی",
+      "excerpt": "چرا پیش از تصمیم درباره سپتوپلاستی باید علت گرفتگی بینی به‌صورت فردی بررسی شود.",
+      "content": "<p>تیغه بینی دو سمت بینی را جدا می‌کند. انحراف آن می‌تواند در گرفتگی نقش داشته باشد، اما تورم و شرایط دیگر نیز می‌توانند جریان هوا را تحت تأثیر قرار دهند. به همین دلیل علائم و معاینه پیش از انتخاب درمان مهم هستند.</p><p>اگر مشکل ساختاری تیغه مهم باشد، پزشک ENT می‌تواند درباره مناسب بودن سپتوپلاستی و گزینه‌های دیگر توضیح دهد.</p>",
+      "reference": "University Hospitals Sussex NHS Foundation Trust: https://www.uhsussex.nhs.uk/resources/septoplasty-and-septorhinoplasty/",
+      "image": "ent"
+    },
+    {
+      "key": "sinus-symptoms-assessment",
+      "lang": "fa",
+      "title": "وقتی علائم سینوسی دوباره برمی‌گردند",
+      "excerpt": "علائم مداوم یا تکرارشونده سینوس می‌توانند علت‌های مختلفی داشته باشند و باید بر اساس الگوی علائم بررسی شوند.",
+      "content": "<p>علائم سینوسی می‌توانند شامل گرفتگی یا ترشح بینی و احساس فشار در صورت باشند. شرایط مختلف ممکن است علائم مشابه ایجاد کنند و علت همه دوره‌ها یکسان نیست.</p><p>اگر علائم ادامه‌دار یا تکرارشونده هستند، ارزیابی بالینی می‌تواند مشخص کند آیا بررسی بیشتری لازم است.</p>",
+      "reference": "CDC: https://www.cdc.gov/sinus-infection/about/index.html",
+      "image": "room"
+    },
+    {
+      "key": "rhinoplasty-consultation-guide",
+      "lang": "ar",
+      "title": "الاستعداد لاستشارة تجميل الأنف",
+      "excerpt": "موضوعات تساعد على تركيز الاستشارة على الأهداف ووظيفة الأنف والخيارات والتوقعات الواقعية.",
+      "content": "<p>الاستشارة الجيدة حوار متبادل. اشرح ما يهمك وما إذا كان التنفس جزءاً من المشكلة وأي إصابة أو جراحة سابقة للأنف. بعد التقييم يمكن للطبيب مناقشة الخيارات المناسبة.</p><p>اسأل عن البدائل والمخاطر ذات الصلة والتعافي والمتابعة. تختلف النتائج بين الأشخاص ولا ينبغي ضمانها.</p>",
+      "reference": "NHS: https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/nose-reshaping-rhinoplasty/",
+      "image": "ent"
+    },
+    {
+      "key": "deviated-septum-assessment",
+      "lang": "ar",
+      "title": "انحراف الحاجز وانسداد الأنف",
+      "excerpt": "لماذا يحتاج انسداد الأنف إلى تقييم فردي قبل تحديد ما إذا كان تقويم الحاجز مناسباً.",
+      "content": "<p>يقسم الحاجز الأنفي جانبي الأنف. قد يساهم الانحراف في الانسداد، لكن التورم وحالات أخرى قد تؤثر أيضاً على تدفق الهواء. لذلك تهم الأعراض والفحص قبل اختيار العلاج.</p><p>إذا كانت مشكلة الحاجز البنيوية مهمة، يمكن لطبيب ENT مناقشة ملاءمة تقويم الحاجز والبدائل ذات الصلة.</p>",
+      "reference": "University Hospitals Sussex NHS Foundation Trust: https://www.uhsussex.nhs.uk/resources/septoplasty-and-septorhinoplasty/",
+      "image": "ent"
+    },
+    {
+      "key": "sinus-symptoms-assessment",
+      "lang": "ar",
+      "title": "عندما تتكرر أعراض الجيوب الأنفية",
+      "excerpt": "قد تكون للأعراض المستمرة أو المتكررة أسباب مختلفة، ولذلك يعتمد التقييم على نمط الأعراض والمشكلة الأساسية.",
+      "content": "<p>قد تشمل أعراض الجيوب انسداد الأنف أو الإفرازات والضغط في الوجه. يمكن لحالات مختلفة أن تسبب أعراضاً متشابهة، ولا يكون السبب واحداً في كل مرة.</p><p>إذا استمرت الأعراض أو تكررت، يمكن للتقييم السريري تحديد الحاجة إلى فحوصات إضافية.</p>",
+      "reference": "CDC: https://www.cdc.gov/sinus-infection/about/index.html",
+      "image": "room"
+    }
+  ],
+  "doctors": [
+    {
+      "key": "doctor-demo",
+      "lang": "en",
+      "title": "Dr. Mahdavi — Demo profile",
+      "excerpt": "Demo profile for presentation. Replace this text and image with the doctor's verified biography, qualifications and approved portrait before public launch.",
+      "content": "<h2>Doctor profile placeholder</h2><p>This section is ready for the verified professional biography, clinical interests, training, memberships and consultation approach.</p><p><strong>Demo content:</strong> no qualifications or professional claims are invented here. Replace this block with approved information from the practice.</p>",
+      "image": "ent"
+    },
+    {
+      "key": "doctor-demo",
+      "lang": "fa",
+      "title": "دکتر مهدوی — پروفایل نمایشی",
+      "excerpt": "پروفایل نمایشی برای ارائه پروژه. پیش از انتشار عمومی، این متن و تصویر را با بیوگرافی، مدارک تأییدشده و عکس مورد تأیید پزشک جایگزین کنید.",
+      "content": "<h2>پروفایل نمایشی پزشک</h2><p>این بخش برای بیوگرافی حرفه‌ای تأییدشده، حوزه‌های فعالیت، آموزش‌ها، عضویت‌ها و رویکرد مشاوره آماده شده است.</p><p><strong>محتوای نمایشی:</strong> هیچ مدرک یا ادعای حرفه‌ای ساختگی در این متن وارد نشده است.</p>",
+      "image": "ent"
+    },
+    {
+      "key": "doctor-demo",
+      "lang": "ar",
+      "title": "د. مهدوي — ملف تجريبي",
+      "excerpt": "ملف تجريبي لعرض المشروع. استبدل هذا النص والصورة بالسيرة المهنية والمؤهلات الموثقة والصورة المعتمدة قبل النشر العام.",
+      "content": "<h2>نموذج لملف الطبيب</h2><p>هذا القسم جاهز للسيرة المهنية الموثقة ومجالات العمل والتدريب والعضويات ونهج الاستشارة.</p><p><strong>محتوى تجريبي:</strong> لا يتضمن هذا النص مؤهلات أو ادعاءات مهنية مختلقة.</p>",
+      "image": "ent"
+    }
+  ],
+  "reviews": [
+    {
+      "key": "review-clear-explanation",
+      "lang": "en",
+      "title": "  — replace before launch",
+      "content": "<p>Demo placeholder — The consultation steps were explained clearly and I knew what information I needed for the next step.</p>"
+    },
+    {
+      "key": "review-organised-care",
+      "lang": "en",
+      "title": "  — replace before launch",
+      "content": "<p>Demo placeholder — The process felt organised, the information was easy to understand, and my questions had space in the consultation.</p>"
+    },
+    {
+      "key": "review-follow-up",
+      "lang": "en",
+      "title": "  — replace before launch",
+      "content": "<p>Demo placeholder — I appreciated the clear explanation of options, limitations and follow-up.</p>"
+    },
+    {
+      "key": "review-clear-explanation",
+      "lang": "fa",
+      "title": " ",
+      "content": "<p>نمونه نمایشی — مراحل مشاوره روشن توضیح داده شد و می‌دانستم برای مرحله بعد چه اطلاعاتی لازم است.</p>"
+    },
+    {
+      "key": "review-organised-care",
+      "lang": "fa",
+      "title": " ",
+      "content": "<p>نمونه نمایشی — روند کار منظم بود، توضیحات قابل فهم بود و برای مطرح کردن سؤال‌ها زمان کافی وجود داشت.</p>"
+    },
+    {
+      "key": "review-follow-up",
+      "lang": "fa",
+      "title": " ",
+      "content": "<p>نمونه نمایشی — توضیح روشن درباره گزینه‌ها، محدودیت‌ها و پیگیری برای من مفید بود.</p>"
+    },
+    {
+      "key": "review-clear-explanation",
+      "lang": "ar",
+      "title": "مراجعة تجريبية — تستبدل قبل النشر",
+      "content": "<p>نموذج تجريبي — تم شرح خطوات الاستشارة بوضوح وعرفت المعلومات المطلوبة للخطوة التالية.</p>"
+    },
+    {
+      "key": "review-organised-care",
+      "lang": "ar",
+      "title": "مراجعة تجريبية — تستبدل قبل النشر",
+      "content": "<p>نموذج تجريبي — كانت العملية منظمة والمعلومات سهلة الفهم وكان هناك مجال كافٍ للأسئلة.</p>"
+    },
+    {
+      "key": "review-follow-up",
+      "lang": "ar",
+      "title": "مراجعة تجريبية — تستبدل قبل النشر",
+      "content": "<p>نموذج تجريبي — كان شرح الخيارات والحدود والمتابعة واضحاً ومفيداً.</p>"
+    }
+  ],
+  "cases": [
+    {
+      "key": "demo-rhino-profile",
+      "lang": "en",
+      "title": "Demo case — Rhinoplasty profile",
+      "excerpt": "AI-generated illustrative placeholder for the website gallery. Not a real patient or clinical outcome.",
+      "summary": "AI-generated illustrative placeholder. Replace both images with an approved real case before public launch.",
+      "result_time": "Illustrative demo — no clinical timeline",
+      "consent_status": "demo",
+      "category": "Rhinoplasty",
+      "before_image": "rhino_profile_before",
+      "after_image": "rhino_profile_after"
+    },
+    {
+      "key": "demo-rhino-three-quarter",
+      "lang": "en",
+      "title": "Demo case — Rhinoplasty three-quarter view",
+      "excerpt": "AI-generated illustrative placeholder for the website gallery. Not a real patient or clinical outcome.",
+      "summary": "Synthetic demonstration image pair used only to show the gallery layout and image comparison component.",
+      "result_time": "Illustrative demo — no clinical timeline",
+      "consent_status": "demo",
+      "category": "Rhinoplasty",
+      "before_image": "rhino_three_quarter_before",
+      "after_image": "rhino_three_quarter_after"
+    },
+    {
+      "key": "demo-ear-profile",
+      "lang": "en",
+      "title": "Demo case — Ear profile",
+      "excerpt": "AI-generated illustrative placeholder for the website gallery. Not a real patient or clinical outcome.",
+      "summary": "Synthetic demonstration image pair. Replace with an approved real case if this treatment is offered.",
+      "result_time": "Illustrative demo — no clinical timeline",
+      "consent_status": "demo",
+      "category": "Ear aesthetics",
+      "before_image": "ear_profile_before",
+      "after_image": "ear_profile_after"
+    },
+    {
+      "key": "demo-rhino-profile",
+      "lang": "fa",
+      "title": "نمونه نمایشی — رینوپلاستی از نیم‌رخ",
+      "excerpt": "تصاویر نمایشی ساخته‌شده با هوش مصنوعی برای گالری سایت؛ بیمار یا نتیجه واقعی درمان نیستند.",
+      "summary": "نمونه تصویری مصنوعی برای نمایش ساختار سایت. پیش از انتشار عمومی، هر دو تصویر با پرونده واقعی و دارای مجوز انتشار جایگزین شوند.",
+      "result_time": "نمونه نمایشی — بدون زمان واقعی درمان",
+      "consent_status": "demo",
+      "category": "رینوپلاستی",
+      "before_image": "rhino_profile_before",
+      "after_image": "rhino_profile_after"
+    },
+    {
+      "key": "demo-rhino-three-quarter",
+      "lang": "fa",
+      "title": "نمونه نمایشی — رینوپلاستی زاویه سه‌رخ",
+      "excerpt": "تصاویر نمایشی ساخته‌شده با هوش مصنوعی برای گالری سایت؛ بیمار یا نتیجه واقعی درمان نیستند.",
+      "summary": "این جفت تصویر مصنوعی فقط برای نمایش ظاهر گالری و مقایسه قبل و بعد استفاده می‌شود.",
+      "result_time": "نمونه نمایشی — بدون زمان واقعی درمان",
+      "consent_status": "demo",
+      "category": "رینوپلاستی",
+      "before_image": "rhino_three_quarter_before",
+      "after_image": "rhino_three_quarter_after"
+    },
+    {
+      "key": "demo-ear-profile",
+      "lang": "fa",
+      "title": "نمونه نمایشی — فرم گوش از نیم‌رخ",
+      "excerpt": "تصاویر نمایشی ساخته‌شده با هوش مصنوعی برای گالری سایت؛ بیمار یا نتیجه واقعی درمان نیستند.",
+      "summary": "جفت تصویر مصنوعی برای نمایش گالری. در صورت ارائه این خدمت، با پرونده واقعی و دارای مجوز جایگزین شود.",
+      "result_time": "نمونه نمایشی — بدون زمان واقعی درمان",
+      "consent_status": "demo",
+      "category": "زیبایی گوش",
+      "before_image": "ear_profile_before",
+      "after_image": "ear_profile_after"
+    },
+    {
+      "key": "demo-rhino-profile",
+      "lang": "ar",
+      "title": "حالة تجريبية — تجميل الأنف من الجانب",
+      "excerpt": "صور توضيحية مولدة بالذكاء الاصطناعي لعرض المعرض، وليست لمريض حقيقي أو نتيجة علاج حقيقية.",
+      "summary": "نموذج بصري اصطناعي لعرض تصميم الموقع. استبدل الصورتين بحالة حقيقية معتمدة قبل النشر العام.",
+      "result_time": "نموذج توضيحي — لا يوجد جدول علاجي حقيقي",
+      "consent_status": "demo",
+      "category": "تجميل الأنف",
+      "before_image": "rhino_profile_before",
+      "after_image": "rhino_profile_after"
+    },
+    {
+      "key": "demo-rhino-three-quarter",
+      "lang": "ar",
+      "title": "حالة تجريبية — تجميل الأنف بزاوية ثلاثة أرباع",
+      "excerpt": "صور توضيحية مولدة بالذكاء الاصطناعي لعرض المعرض، وليست لمريض حقيقي أو نتيجة علاج حقيقية.",
+      "summary": "زوج صور اصطناعي يستخدم فقط لعرض تصميم المعرض ومكوّن المقارنة قبل وبعد.",
+      "result_time": "نموذج توضيحي — لا يوجد جدول علاجي حقيقي",
+      "consent_status": "demo",
+      "category": "تجميل الأنف",
+      "before_image": "rhino_three_quarter_before",
+      "after_image": "rhino_three_quarter_after"
+    },
+    {
+      "key": "demo-ear-profile",
+      "lang": "ar",
+      "title": "حالة تجريبية — الأذن من الجانب",
+      "excerpt": "صور توضيحية مولدة بالذكاء الاصطناعي لعرض المعرض، وليست لمريض حقيقي أو نتيجة علاج حقيقية.",
+      "summary": "زوج صور اصطناعي لعرض المعرض. استبدله بحالة حقيقية معتمدة إذا كانت هذه الخدمة متاحة.",
+      "result_time": "نموذج توضيحي — لا يوجد جدول علاجي حقيقي",
+      "consent_status": "demo",
+      "category": "تجميل الأذن",
+      "before_image": "ear_profile_before",
+      "after_image": "ear_profile_after"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+node_modules
+dist
+.next
+.sites-runtime
+.wrangler
+package-lock.json

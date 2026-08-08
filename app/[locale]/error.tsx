@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorPage({reset}:{error:Error & {digest?:string};reset:()=>void}){return <main className="page-loader"><div className="content-card" role="alert"><span className="eyebrow">Something went wrong</span><h1>We could not load this page.</h1><p className="muted">Please try again. No sensitive error details are shown.</p><button className="btn btn-primary" onClick={reset}>Try again</button></div></main>}
