@@ -7,5 +7,5 @@ import { getPosts } from "@/lib/api/content";
 export default async function BlogPage({params}:{params:Promise<{locale:string}>}) {
   const {locale}=await params; if(!isLocale(locale)) notFound(); const copy=copyByLocale[locale];
   const posts=await getPosts(locale);
-  return <main><PageHero locale={locale} eyebrow="Medical journal" title={copy.nav.blog} text={copy.labels.journalText}/><ContentSection><BlogList locale={locale} posts={posts}/></ContentSection></main>;
+  return <main><PageHero locale={locale} eyebrow={copy.pages.blogEyebrow} title={copy.nav.blog} text={copy.labels.journalText}/><ContentSection><BlogList locale={locale} posts={posts}/></ContentSection></main>;
 }

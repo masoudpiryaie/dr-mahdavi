@@ -1,1 +1,269 @@
-{"loading":"Loading...","sending":"Sending...","searching":"Searching...","wait":"Please wait..."}
+{
+  "loading": "Loading...",
+  "sending": "Sending...",
+  "searching": "Searching...",
+  "wait": "Please wait...",
+  "brand": {
+    "mark": "م",
+    "name": "Dr. Mahdavi",
+    "subtitle": "ENT & Facial Aesthetic Surgeon",
+    "homeLabel": "Dr. Mahdavi home"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "fa": "فارسی",
+    "ar": "العربية"
+  },
+  "nav": {
+    "home": "Home",
+    "doctor": "Doctor",
+    "services": "Services",
+    "gallery": "Before & After",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "book": "Book Consultation"
+  },
+  "hero": {
+    "badge": "ENT & Facial Aesthetic Care",
+    "title": "Specialist care, with function and confidence in balance.",
+    "text": "A calm, personal approach to ENT and facial aesthetic consultation — built around clear information, careful assessment and realistic expectations.",
+    "book": "Book a consultation",
+    "gallery": "View before & after"
+  },
+  "trust": [
+    [
+      "Specialist",
+      "ENT focus"
+    ],
+    [
+      "Personal",
+      "One-doctor care"
+    ],
+    [
+      "Clear",
+      "Recovery guidance"
+    ],
+    [
+      "Safety-first",
+      "Responsible advice"
+    ]
+  ],
+  "labels": {
+    "featured": "Featured treatments",
+    "featuredText": "Explore common areas of ENT and facial care. Every treatment starts with an individual assessment.",
+    "why": "Why choose Dr. Mahdavi",
+    "whyText": "Clinical decisions should feel understandable, personal and measured.",
+    "doctor": "Meet your doctor",
+    "readProfile": "View full profile",
+    "results": "Before & after",
+    "resultsText": "Only cases approved for publication are shown in this gallery.",
+    "viewGallery": "View gallery",
+    "faq": "Common questions",
+    "faqText": "Simple answers before you decide whether to book.",
+    "allFaq": "See all FAQs",
+    "journal": "Patient education",
+    "journalText": "Clear medical reading for better prepared consultations.",
+    "contactTitle": "Ready to talk with the practice?",
+    "contactText": "Send a consultation request or contact the practice directly. No sensitive medical history is requested here.",
+    "learn": "Learn more",
+    "sample": "Image",
+    "before": "Before",
+    "after": "After"
+  },
+  "why": [
+    {
+      "title": "Specialist expertise",
+      "text": "ENT-led assessment keeps medical function at the center of decision making."
+    },
+    {
+      "title": "Personalized care",
+      "text": "One-doctor practice with a direct, individual consultation pathway."
+    },
+    {
+      "title": "Modern techniques",
+      "text": "Treatment planning based on current clinical methods and appropriate technology."
+    },
+    {
+      "title": "Function + aesthetics",
+      "text": "Where relevant, both breathing/function and appearance are considered together."
+    },
+    {
+      "title": "Clear recovery guidance",
+      "text": "Practical explanations of stages, uncertainty and follow-up expectations."
+    },
+    {
+      "title": "Ongoing support",
+      "text": "Follow-up is treated as part of care, not an afterthought."
+    }
+  ],
+  "common": {
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "all": "All",
+    "select": "Select…",
+    "retry": "Try again"
+  },
+  "loadingUi": {
+    "sectionError": "Could not load this section.",
+    "empty": "No content yet."
+  },
+  "seo": {
+    "specialty": "Otolaryngologic",
+    "organizationName": "Dr. Mahdavi Medical Practice",
+    "homeTitle": "ENT & Facial Aesthetic Surgeon"
+  },
+  "a11y": {
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "contactActions": "Contact actions",
+    "medicalDisclaimer": "Medical disclaimer",
+    "previousReview": "Previous review",
+    "nextReview": "Next review",
+    "treatmentFilter": "Treatment filter",
+    "openCase": "Open {title}",
+    "closeCase": "Close case",
+    "faqCategories": "FAQ categories",
+    "closeAssistant": "Close assistant"
+  },
+  "home": {
+    "trustMini": [
+      "Clear consultation",
+      "Responsible expectations",
+      "Follow-up focused"
+    ],
+    "clinicalGallery": "Clinical gallery",
+    "patientFeedback": "Patient feedback",
+    "reviews": "Reviews",
+    "medicalJournal": "Medical journal",
+    "practiceImageAlt": "Dr. Mahdavi practice"
+  },
+  "empty": {
+    "services": "No services have been published for this language yet.",
+    "doctor": "The doctor profile has not been published for this language yet.",
+    "cases": "No approved before-and-after cases have been published for this language yet.",
+    "galleryCases": "No approved cases have been published for this language yet.",
+    "reviews": "No patient reviews have been published for this language yet.",
+    "faqs": "No FAQs have been published for this language yet.",
+    "articles": "No matching articles.",
+    "legal": "This page has not been published in WordPress for this language yet."
+  },
+  "footer": {
+    "medicalInfo": "Medical information on this website is general and does not replace personal medical advice.",
+    "quickLinks": "Quick links",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "cookies": "Cookies",
+    "medicalDisclaimer": "Medical disclaimer",
+    "legalNotice": "Legal notice"
+  },
+  "medical": {
+    "title": "Medical information",
+    "text": "Information on this page is general and does not replace personal medical assessment or advice. Outcomes and recovery vary between individuals."
+  },
+  "pages": {
+    "galleryEyebrow": "Clinical gallery",
+    "consultationEyebrow": "Consultation request",
+    "consultationIntro": "Choose a preferred time and contact method. The practice will confirm availability after reviewing your request.",
+    "privacyNote": "Privacy note",
+    "privacyNoteText": "Please do not include sensitive medical history in this public form. If medical documents are needed, the practice will provide an appropriate route.",
+    "contactEyebrow": "Private practice",
+    "contactIntro": "Contact the practice directly or send a consultation request.",
+    "practiceContact": "Practice contact",
+    "sendMessage": "Send a message",
+    "practiceImageAlt": "Practice",
+    "blogEyebrow": "Medical journal",
+    "faqEyebrow": "Patient information",
+    "servicesEyebrow": "ENT care",
+    "legalEyebrow": "Practice information",
+    "contentNotPublished": "Content not published"
+  },
+  "consultationForm": {
+    "ariaLabel": "Consultation request",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "email": "Email",
+    "treatment": "Preferred treatment",
+    "date": "Preferred date",
+    "time": "Preferred time",
+    "language": "Preferred language",
+    "contactMethod": "Preferred contact method",
+    "optionalMessage": "Optional message — please do not include sensitive medical history",
+    "consent": "I agree that the practice may use these contact details to respond to my consultation request. I have read the privacy information.",
+    "send": "Send consultation request",
+    "successTitle": "Request received",
+    "successText": "Your reference is {reference}. The practice will review your preferred time and contact you to confirm. This is not yet a confirmed appointment.",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening",
+    "phoneMethod": "Phone",
+    "whatsappMethod": "WhatsApp",
+    "emailMethod": "Email",
+    "requestFailed": "The request could not be sent. Please try again.",
+    "validation": {
+      "fullName": "Please enter your full name",
+      "phone": "Please enter a valid phone number",
+      "email": "Please enter a valid email",
+      "treatment": "Please select a treatment",
+      "date": "Please select a preferred date",
+      "time": "Please select a preferred time",
+      "message": "Message is too long",
+      "consent": "Privacy consent is required"
+    }
+  },
+  "contactForm": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message — do not include sensitive medical information",
+    "send": "Send message",
+    "success": "Message received. The practice will reply using the contact details you provided.",
+    "requestFailed": "The message could not be sent. Please try again."
+  },
+  "blogUi": {
+    "searchArticles": "Search articles",
+    "reviewedBy": "Medically reviewed by:",
+    "lastReviewed": "Last reviewed:",
+    "references": "References"
+  },
+  "search": {
+    "eyebrow": "Search",
+    "title": "Search results",
+    "intro": "Search treatments and patient education.",
+    "resultsFor": "Results for “{query}”",
+    "label": "Search",
+    "noResults": "No matching content found.",
+    "enterTerm": "Enter a search term."
+  },
+  "legal": {
+    "eyebrow": "Practice information",
+    "fallbackTitle": "Content not published"
+  },
+  "reviews": {
+    "label": "Patient reviews"
+  },
+  "assistant": {
+    "title": "Practice assistant",
+    "button": "Assistant",
+    "description": "This optional assistant can help with site navigation and general practice information. It cannot diagnose, provide medical advice, or replace a healthcare professional.",
+    "disabled": "Navigation assistant is disabled by default."
+  },
+  "errorPage": {
+    "eyebrow": "Something went wrong",
+    "title": "We could not load this page.",
+    "text": "Please try again. No sensitive error details are shown.",
+    "retry": "Try again"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This localized page does not exist.",
+    "home": "Home"
+  },
+  "article": {
+    "reviewedBy": "Medically reviewed by:",
+    "lastReviewed": "Last reviewed:",
+    "references": "References"
+  }
+}
